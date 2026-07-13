@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/DiegoArroyo04/TotalTasks/blob/main/ContenidoREADME/nuevoLogo_SinFondo.png?raw=true" alt="Logo TotalTasks" width="250">
+  <img src="https://github.com/Javii02/TotalTasks/blob/main/ContenidoREADME/nuevoLogo_SinFondo.png?raw=true" alt="Logo TotalTasks" width="250">
 </p>
 
 <h1 align="center">TotalTasks 🧩️ – Plataforma de Gestión de Tareas</h1>
@@ -46,7 +46,7 @@ TotalTasks nace con la idea de proporcionar una herramienta accesible y potente 
 ### 🎨 Landing Page
 
 <p align="center">
-  <img src="https://github.com/DiegoArroyo04/TotalTasks/blob/main/ContenidoREADME/landingPage.png?raw=true" alt="Landing page" width="900">
+  <img src="https://github.com/Javii02/TotalTasks/blob/main/ContenidoREADME/landingPage.png?raw=true" alt="Landing page" width="900">
 </p>
 
 * Accesos directos a Inicio, Características, FAQ.
@@ -56,7 +56,7 @@ TotalTasks nace con la idea de proporcionar una herramienta accesible y potente 
 ### 🔑 Inicio de Sesión
 
 <p align="center">
-  <img src="https://github.com/DiegoArroyo04/TotalTasks/blob/main/ContenidoREADME/loginPage.png?raw=true" alt="Login" width="900">
+  <img src="https://github.com/Javii02/TotalTasks/blob/main/ContenidoREADME/loginPage.png?raw=true" alt="Login" width="900">
 </p>
 
 * Login manual: usuario y contraseña.
@@ -70,7 +70,7 @@ TotalTasks nace con la idea de proporcionar una herramienta accesible y potente 
 ### 📅 Registro de Usuarios
 
 <p align="center">
-  <img src="https://github.com/DiegoArroyo04/TotalTasks/blob/main/ContenidoREADME/RegisterPage.png?raw=true" alt="Register" width="900">
+  <img src="https://github.com/Javii02/TotalTasks/blob/main/ContenidoREADME/RegisterPage.png?raw=true" alt="Register" width="900">
 </p>
 
 * Formulario validado con:
@@ -84,7 +84,7 @@ TotalTasks nace con la idea de proporcionar una herramienta accesible y potente 
 ### 📊 Dashboard
 
 <p align="center">
-  <img src="https://github.com/DiegoArroyo04/TotalTasks/blob/main/ContenidoREADME/Dashboard.png?raw=true" alt="Dashboard" width="900">
+  <img src="https://github.com/Javii02/TotalTasks/blob/main/ContenidoREADME/Dashboard.png?raw=true" alt="Dashboard" width="900">
 </p>
 
 * Crear proyectos.
@@ -94,7 +94,7 @@ TotalTasks nace con la idea de proporcionar una herramienta accesible y potente 
 ### 📊 Proyecto kanban
 
 <p align="center">
-  <img src="https://github.com/DiegoArroyo04/TotalTasks/blob/main/ContenidoREADME/Kanban.png?raw=true" alt="Kanban" width="900">
+  <img src="https://github.com/Javii02/TotalTasks/blob/main/ContenidoREADME/Kanban.png?raw=true" alt="Kanban" width="900">
 </p>
 
 * Crear columnas y tareas al vuelo.
@@ -105,7 +105,7 @@ TotalTasks nace con la idea de proporcionar una herramienta accesible y potente 
 ### 📊 Proyecto Scrum
 
 <p align="center">
-  <img src="https://github.com/DiegoArroyo04/TotalTasks/blob/main/ContenidoREADME/Scrum.png?raw=true" alt="Scrum" width="900">
+  <img src="https://github.com/Javii02/TotalTasks/blob/main/ContenidoREADME/Scrum.png?raw=true" alt="Scrum" width="900">
 </p>
 
 * Crear historias de usuario.
@@ -158,7 +158,7 @@ Opcion 1 -> Hacer click en el botón de `<> Code` y darle a la opción de `Downl
 Opcion 2 -> Abrir terminal de Git Bash en la ubicación deseada y ejecutar:
 
 ```bash
-git clone https://github.com/DiegoArroyo04/TotalTasks.git
+git clone https://github.com/Javii02/TotalTasks.git
 ```
 
 ## 2. Crear la base de datos
